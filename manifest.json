@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Scraper Extension",
+  "version": "1.0",
+  "description": "Chrome extension with scraping controls",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}
